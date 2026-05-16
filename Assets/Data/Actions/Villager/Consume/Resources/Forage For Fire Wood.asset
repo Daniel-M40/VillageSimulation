@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cbe3bf2a6ae486692845c875368e73e, type: 3}
+  m_Name: Forage For Fire Wood
+  m_EditorClassIdentifier: Assembly-CSharp::GOAP.Data.AgentActionData
+  actionName: Forage For Fire Wood
+  priority: 10
+  producesThoughts: 1
+  requiredObjectType: {fileID: 0}
+  requiresReservation: 0
+  strategyType: 2
+  relationshipEffectTrigger:
+    opinionDelta: 0
+    familiarityDelta: 0
+  completionEffects:
+  - thresholdValue: 0
+    effect: {fileID: 11400000, guid: a9b8c7d6e5f4a3b2c1d0e9f8a7b6c5d4, type: 2}
+    type: 2
+    duration: 10
+  locationStrategy: {fileID: 0}
+  spawnObject: {fileID: 0}
+  duration: 40
+  wanderRadius: 0
+  blackboardDataSO: {fileID: 11400000, guid: 5c3af91d4e3d1124c8b1fea06404aa2b, type: 2}
+  incrementTimer: 1
+  increase: 0
+  decrease: 1
+  preconditionKeys:
+  - {fileID: 11400000, guid: fcab7623b610af24d945c30d28d18dd0, type: 2}
+  effectKeys:
+  - {fileID: 11400000, guid: 7b61969a1c183fc49b69c0fe9d96f8c7, type: 2}
+  description: 

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9af385bb76154e22bd41ca0685f574c0, type: 3}
+  m_Name: Should Gather Food
+  m_EditorClassIdentifier: Assembly-CSharp::UtilityAI.Considerations.CompositeConsideration
+  allMustBeNonZero: 1
+  operation: 1
+  considerations:
+  - {fileID: 11400000, guid: 160176d1bed7d79458e1377f8d6aac9d, type: 2}
+  - {fileID: 11400000, guid: f301b9d12c6d6ca438b3c2a4de81c65f, type: 2}

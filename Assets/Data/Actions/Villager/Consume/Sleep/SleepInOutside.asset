@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cbe3bf2a6ae486692845c875368e73e, type: 3}
+  m_Name: SleepInOutside
+  m_EditorClassIdentifier: Assembly-CSharp::GOAP.Data.AgentActionData
+  actionName: SleepInOutside
+  priority: 10
+  producesThoughts: 1
+  requiredObjectType: {fileID: 0}
+  requiresReservation: 0
+  strategyType: 2
+  relationshipEffectTrigger:
+    opinionDelta: 0
+    familiarityDelta: 0
+  completionEffects:
+  - thresholdValue: 0
+    effect: {fileID: 11400000, guid: fd4c7e4eb0876ff49aa8e297e32d8c4b, type: 2}
+    type: 2
+    duration: 0
+  locationStrategy: {fileID: 0}
+  spawnObject: {fileID: 0}
+  duration: 60
+  wanderRadius: 0
+  blackboardDataSO: {fileID: 11400000, guid: 5c3af91d4e3d1124c8b1fea06404aa2b, type: 2}
+  incrementTimer: 1
+  increase: 0.5
+  decrease: 0
+  preconditionKeys:
+  - {fileID: 11400000, guid: fcab7623b610af24d945c30d28d18dd0, type: 2}
+  effectKeys:
+  - {fileID: 11400000, guid: cf8e640aa5f594247b91a1e63c529798, type: 2}
+  description: 

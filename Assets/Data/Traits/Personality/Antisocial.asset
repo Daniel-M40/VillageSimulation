@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f96ba663d03440ea0e255b2d61304bb, type: 3}
+  m_Name: Antisocial
+  m_EditorClassIdentifier: Assembly-CSharp::Components.Stats.TraitData
+  traitKey: {fileID: 11400000, guid: a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7, type: 2}
+  considerationBiases:
+  - considerationKey: {fileID: 11400000, guid: 0256aa2e179104f4eb4f8d02a402d094, type: 2}
+    bias: -0.3
+  actionBiases: []
+  observationBiases:
+  - context: 4
+    opinionMultiplier: 0.5
+    opinionBonus: -8
+  - context: 0
+    opinionMultiplier: 1.3
+    opinionBonus: 5
+  achieveTraitThreshold: 0
+  actionEffectKey: {fileID: 0}

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cbe3bf2a6ae486692845c875368e73e, type: 3}
+  m_Name: Perform Fishing
+  m_EditorClassIdentifier: Assembly-CSharp::GOAP.Data.AgentActionData
+  actionName: Perform Fishing
+  priority: 1
+  producesThoughts: 1
+  requiredObjectType: {fileID: 11400000, guid: acfd9dc4552ac844eaf551781dca16cb, type: 2}
+  requiresReservation: 1
+  strategyType: 2
+  relationshipEffectTrigger:
+    opinionDelta: 0
+    familiarityDelta: 0
+  completionEffects: []
+  locationStrategy: {fileID: 0}
+  spawnObject: {fileID: 0}
+  duration: 40
+  wanderRadius: 0
+  blackboardDataSO: {fileID: 11400000, guid: 5c3af91d4e3d1124c8b1fea06404aa2b, type: 2}
+  incrementTimer: 1
+  increase: 0
+  decrease: 1
+  preconditionKeys:
+  - {fileID: 11400000, guid: 86e517e6934261a489469b1d7f5e8ae9, type: 2}
+  effectKeys:
+  - {fileID: 11400000, guid: 6bcc233942c3b91459dd9cc879c8e756, type: 2}
+  description: 

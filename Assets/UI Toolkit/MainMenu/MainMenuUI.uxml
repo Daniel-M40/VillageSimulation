@@ -1,0 +1,28 @@
+<ui:UXML
+        xmlns:ui="UnityEngine.UIElements"
+        noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd"
+        editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Common/globalStyle.uss?fileID=7433441132597879392&amp;guid=8c16a42076b9405faca0734df149a02f&amp;type=3#globalStyle"/>
+    <Style src="project://database/Assets/UI%20Toolkit/MainMenu/MainMenuUI.uss?fileID=7433441132597879392&amp;guid=3156fae5fa1a1754484a26c87d04781d&amp;type=3#MainMenuUI"/>
+
+    <ui:VisualElement name="root" class="root-container">
+        <!-- Title Card Section -->
+        <ui:VisualElement name="TitleSection" class="title-section">
+            <ui:VisualElement name="TitleCard" class="title-card">
+                <ui:Label text="VILLAGE SIMULATOR" class="title-text"/>
+                <ui:Label text="An AI-Driven Simulation" class="subtitle-text"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Menu Card Section -->
+        <ui:VisualElement name="MenuSection" class="menu-section">
+            <ui:VisualElement name="MenuCard" class="menu-card">
+                <ui:Button name="ContinueGameBtn" text="Continue" class="menu-button"/>
+                <ui:Button name="NewGameBtn" text="New Game" class="menu-button"/>
+                <ui:Button name="LoadGameBtn" text="Load Game" class="menu-button"/>
+                <ui:Button name="SettingsBtn" text="Settings" class="menu-button"/>
+                <ui:Button name="ExitGameBtn" text="Exit" class="menu-button"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

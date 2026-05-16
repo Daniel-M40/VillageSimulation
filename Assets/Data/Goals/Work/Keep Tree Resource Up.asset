@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2c32669a05d44a89f2a87655e0f626d, type: 3}
+  m_Name: Keep Tree Resource Up
+  m_EditorClassIdentifier: Assembly-CSharp::GOAP.Data.AgentGoalData
+  goalName: KeepResourceUp
+  consideration: {fileID: 11400000, guid: c4cf640250b419444905be6f9dcdd425, type: 2}
+  desiredEffectBeliefKey: {fileID: 11400000, guid: c3e9cfe94c0b124419905763ba1593d7, type: 2}
+  cooldownSeconds: 10
+  debugEvaluationLog: 0
+  description: 

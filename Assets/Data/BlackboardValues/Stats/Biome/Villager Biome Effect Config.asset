@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a4eb908bff64c3e998d5310c100b408, type: 3}
+  m_Name: Villager Biome Effect Config
+  m_EditorClassIdentifier: Assembly-CSharp::Components.Blackboard.Stats.Biome.BiomeEffectConfig
+  biomeModifiers:
+  - biome: 1
+    statMultipliers:
+    - statData: {fileID: 11400000, guid: 5c3af91d4e3d1124c8b1fea06404aa2b, type: 2}
+      decayMultiplier: 1.25
+    - statData: {fileID: 11400000, guid: de41208d92f89084a93c98a6865fb172, type: 2}
+      decayMultiplier: 1.25
+  - biome: 2
+    statMultipliers:
+    - statData: {fileID: 11400000, guid: 5c3af91d4e3d1124c8b1fea06404aa2b, type: 2}
+      decayMultiplier: 1.25
+    - statData: {fileID: 11400000, guid: de41208d92f89084a93c98a6865fb172, type: 2}
+      decayMultiplier: 1.25
+    - statData: {fileID: 11400000, guid: 667dcbaf9bd912d40aaee15003a5e135, type: 2}
+      decayMultiplier: 1.25
+    - statData: {fileID: 11400000, guid: 09076561abed4c34d95c6061f7ff84e8, type: 2}
+      decayMultiplier: 1.5
+  - biome: 3
+    statMultipliers:
+    - statData: {fileID: 11400000, guid: de41208d92f89084a93c98a6865fb172, type: 2}
+      decayMultiplier: 1.25
+    - statData: {fileID: 11400000, guid: 667dcbaf9bd912d40aaee15003a5e135, type: 2}
+      decayMultiplier: 1.25

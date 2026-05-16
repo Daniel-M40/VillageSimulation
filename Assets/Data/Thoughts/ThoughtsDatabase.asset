@@ -1,0 +1,331 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 091fc79a213c4722be1e23b129a91173, type: 3}
+  m_Name: ThoughtsDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::Components.Thoughts.Data.ThoughtDatabase
+  categories:
+  - categoryName: Daily Needs
+    actions:
+    - actionKey: {fileID: 11400000, guid: 415fb3ef13079f147a884a28d424c27b, type: 2}
+      thoughts:
+        positiveMessages:
+        - Enjoyed that meal
+        - That was satisfying
+        - Tasty
+        - Just what I needed
+        - Delicious
+        - My compliments to the chef
+        - Hearty and filling
+        - Comfort food at its finest
+        - My hunger is satisfied
+        - That hit the spot
+        - Better than I expected
+        - Simple but good
+        - Worth the wait
+        - Mmm, seconds please
+        negativeMessages:
+        - Didn't enjoy that
+        - Tasted awful
+        - Wish I hadn't eaten that
+        - Not my favorite
+        - Could have been better
+        - Made me feel worse
+        - Bland and boring
+        - I've had better
+        - That left me wanting more
+        - Overcooked
+        - Under-seasoned
+        - My stomach isn't happy
+        - I'd rather have gone hungry
+        - Not worth the effort to make
+        - Who prepared this?
+        traitModifiers: []
+    - actionKey: {fileID: 11400000, guid: 6ef33656e1ad0ae419ecdf25d178ba78, type: 2}
+      thoughts:
+        positiveMessages:
+        - Learned something
+        - Enjoyed that
+        negativeMessages:
+        - Boring
+        - Couldn't focus
+        - Uninteresting
+        - Waste of time
+        traitModifiers: []
+    - actionKey: {fileID: 11400000, guid: fc327ba8edc9678489fd2affaeecc7e0, type: 2}
+      thoughts:
+        positiveMessages:
+        - Civilized dining
+        - Nice to sit
+        negativeMessages:
+        - Chair was uncomfortable
+        - Awkward seating
+        traitModifiers: []
+    - actionKey: {fileID: 11400000, guid: cf8e640aa5f594247b91a1e63c529798, type: 2}
+      thoughts:
+        positiveMessages:
+        - Slept well
+        - Fully rested
+        - Needed that sleep
+        - Refreshed
+        - Best sleep I've had in days
+        - Dreamt of better times
+        - Woke up energized
+        - Peaceful slumber
+        - Finally, some rest
+        - My bed was calling
+        - Exactly what I needed
+        - Like sleeping on clouds
+        - Recharged and ready
+        negativeMessages:
+        - Restless sleep
+        - Still tired
+        - Uncomfortable
+        - Couldn't sleep properly
+        - Nightmares kept me up
+        - Tossed and turned all night
+        - My back hurts from that bed
+        - Woke up worse than before
+        - Too noisy to sleep properly
+        - My mind wouldn't quiet down
+        - Barely counts as rest
+        - Still exhausted
+        traitModifiers:
+        - traitKey: {fileID: 11400000, guid: b6b59ec2a2ca9bd4da832016d6d757f3, type: 2}
+          suffix: lazy
+    - actionKey: {fileID: 11400000, guid: fff206273fc492f4dbe7afda5b3b2e21, type: 2}
+      thoughts:
+        positiveMessages:
+        - Feeling good
+        - Happy
+        - In good spirits
+        - Content
+        negativeMessages:
+        - Feeling down
+        - Miserable
+        - Unhappy
+        - Depressed
+        traitModifiers: []
+    - actionKey: {fileID: 11400000, guid: 0b2784f28b184264b8214e45728cc078, type: 2}
+      thoughts:
+        positiveMessages:
+        - Feeling healthy
+        - Strong
+        - In good shape
+        - Vigorous
+        negativeMessages:
+        - Feeling unwell
+        - Sick
+        - Weak
+        - In pain
+        traitModifiers: []
+  - categoryName: Default
+    actions:
+    - actionKey: {fileID: 11400000, guid: f687eacda6f8f124090b899840244ebb, type: 2}
+      thoughts:
+        positiveMessages:
+        - The weather is nice
+        - Relaxing
+        negativeMessages:
+        - Wasting time
+        - Should be doing something
+        - Bored
+        - Restless
+        traitModifiers: []
+    - actionKey: {fileID: 11400000, guid: 11e7ffa97538ceb4d806da659699edd7, type: 2}
+      thoughts:
+        positiveMessages:
+        - Moment of peace
+        - Quiet time
+        - Cleared my head
+        - Exploring
+        - Good to move around
+        - The village looks beautiful today
+        - Nice to stretch my legs
+        - Time to think
+        - Discovering new paths
+        - A welcome break
+        negativeMessages:
+        - Doing nothing
+        - Unproductive
+        - Aimless
+        - Going nowhere
+        - Lost
+        - Wasting energy
+        - Aimlessly wandering
+        - What am I even doing?
+        - Should be working
+        - This feels pointless
+        - Going in circles
+        traitModifiers: []
+    - actionKey: {fileID: 11400000, guid: 35d5c3c8998201d4a8df994ba2f683fd, type: 2}
+      thoughts:
+        positiveMessages:
+        - I think i can do this
+        - I should do this
+        - This seems like a good idea
+        negativeMessages:
+        - What are we doing
+        - Why am i doing this
+        - This doesnt seem like a good idea
+        traitModifiers: []
+  - categoryName: Status Effects
+    actions:
+    - actionKey: {fileID: 11400000, guid: 5bab1a077f07ab7488d148163af37e93, type: 2}
+      thoughts:
+        positiveMessages:
+        - I feel great
+        negativeMessages:
+        - I dont feel too good
+        traitModifiers: []
+  - categoryName: Social Observe Agents
+    actions:
+    - actionKey: {fileID: 11400000, guid: 506afb4628e7dbf45a98e3a60dbb4d36, type: 2}
+      thoughts:
+        positiveMessages:
+        - Good to see everyone pulling their weight
+        - At least someone's being useful
+        - We're all doing our part
+        - That's the spirit
+        - Hard work pays off
+        - Nice to see dedication
+        - They're setting a good example
+        - The village is in good hands
+        - Inspiring to watch
+        - That's how it's done
+        - We need more like them
+        - Respect
+        negativeMessages:
+        - Why aren't they helping?
+        - Typical, doing nothing as usual
+        - Must be nice to slack off
+        - We're all struggling and they're just standing there
+        - Someone needs to say something
+        - This isn't fair on the rest of us
+        - While the rest of us work...
+        - Lazy bones
+        - They should be ashamed
+        - Freeloading again
+        - Do they ever contribute?
+        - I'm tired of carrying them
+        traitModifiers:
+        - traitKey: {fileID: 11400000, guid: 905424c009ec71441873da73dc147178, type: 2}
+          suffix: Making the rest of us look bad
+        - traitKey: {fileID: 11400000, guid: 87061c13556a58c4387d877807103533, type: 2}
+          suffix: ...this is unacceptable
+        - traitKey: {fileID: 11400000, guid: b6b59ec2a2ca9bd4da832016d6d757f3, type: 2}
+          suffix: ...not that I can talk
+        - traitKey: {fileID: 11400000, guid: 78622787d809a644b8f609a968cabcc4, type: 2}
+          suffix: ...someone needs to sort them out
+        - traitKey: {fileID: 11400000, guid: 3c1d5e11a39efd242b1f2cfb25a42ddd, type: 2}
+          suffix: ...maybe they need help
+        - traitKey: {fileID: 11400000, guid: 6cb75cf8963174f4cbd6041cf9038f6e, type: 2}
+          suffix: ...I'll deal with this
+  - categoryName: Social Interaction
+    actions:
+    - actionKey: {fileID: 11400000, guid: 7d8ce5451d1e29d4ba963c5dcef7c3ed, type: 2}
+      thoughts:
+        positiveMessages:
+        - Nice chat
+        - Good to catch up
+        - Enjoyed that conversation
+        - They're good company
+        - That was a pleasant surprise
+        - We should do this more often
+        - Always a pleasure
+        - They really get me
+        - Laughed more than I have in days
+        - Needed that connection
+        - Good people to know
+        negativeMessages:
+        - Awkward conversation
+        - Didn't have much to say
+        - That was painful
+        - Would rather have been alone
+        - Forced small talk
+        - Nothing in common
+        - Why did I bother?
+        - Draining
+        - Can't relate to them
+        - Glad that's over
+        traitModifiers: []
+    - actionKey: {fileID: 11400000, guid: 138dfdc4f52bb8346bfbadc8ab3ac20b, type: 2}
+      thoughts:
+        positiveMessages:
+        - Needed to get that off my chest
+        - They needed to hear that
+        - Someone had to say it
+        - Glad I said something
+        negativeMessages:
+        - That didn't go well
+        - Maybe I was too harsh
+        - They didn't take it well
+        - Probably made things worse
+        traitModifiers: []
+    - actionKey: {fileID: 11400000, guid: 78562d29ec53ddd469d84c80a9c2300e, type: 2}
+      thoughts:
+        positiveMessages:
+        - They deserved it
+        - Had to stand my ground
+        - Not backing down on this
+        negativeMessages:
+        - That got out of hand
+        - Shouldn't have lost my temper
+        - This won't end well
+        - Made an enemy today
+        traitModifiers: []
+  - categoryName: Crisis Events
+    actions:
+    - actionKey: {fileID: 11400000, guid: 849c05770f9378a44bfd3246f4be8672, type: 2}
+      thoughts:
+        positiveMessages:
+        - Maybe they have a good reason
+        - Everyone handles stress differently
+        - I won't judge too harshly
+        negativeMessages:
+        - We're in crisis and they're doing nothing
+        - People could die and they don't care
+        - I won't forget this
+        - Useless when it matters most
+        - How can they just stand there
+        - Coward
+        - Their selfishness is unforgivable
+        - We'll remember this
+        - When we needed them most...
+        - Dead weight
+        - True colors showing
+        - They've abandoned us
+        traitModifiers: []
+  fallbackGeneric:
+    positiveMessages:
+    - That went well
+    - Felt productive
+    - Good outcome
+    - Accomplished something
+    - Progress made
+    - Proud of that
+    - Worth the effort
+    - Mission accomplished
+    - Another job done
+    - Getting things done
+    negativeMessages:
+    - That didn't work
+    - Frustrated
+    - Could have gone better
+    - Not ideal
+    - What a waste
+    - Back to square one
+    - Nothing to show for it
+    - That was pointless
+    - Could've been worse I suppose
+    - Disappointing
+    traitModifiers: []
+  globalTraitSuffixes: []

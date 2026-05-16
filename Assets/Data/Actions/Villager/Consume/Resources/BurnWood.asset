@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cbe3bf2a6ae486692845c875368e73e, type: 3}
+  m_Name: BurnWood
+  m_EditorClassIdentifier: Assembly-CSharp::GOAP.Data.AgentActionData
+  actionName: BurnWood
+  priority: 0.5
+  producesThoughts: 1
+  requiredObjectType: {fileID: 11400000, guid: 51cb3d8cf175edc4a94250aa0b2959a0, type: 2}
+  requiresReservation: 0
+  strategyType: 2
+  relationshipEffectTrigger:
+    opinionDelta: 0
+    familiarityDelta: 0
+  completionEffects: []
+  locationStrategy: {fileID: 0}
+  spawnObject: {fileID: 0}
+  duration: 10
+  wanderRadius: 0
+  blackboardDataSO: {fileID: 11400000, guid: ed8d78b70864fcf4eabddc1a7ec7294c, type: 2}
+  incrementTimer: 1
+  increase: 5
+  decrease: 0
+  preconditionKeys:
+  - {fileID: 11400000, guid: 51cb3d8cf175edc4a94250aa0b2959a0, type: 2}
+  effectKeys:
+  - {fileID: 11400000, guid: c3e9cfe94c0b124419905763ba1593d7, type: 2}
+  description: 

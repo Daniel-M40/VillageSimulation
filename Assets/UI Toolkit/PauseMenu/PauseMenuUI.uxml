@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd"
+         editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Common/globalStyle.uss?fileID=7433441132597879392&amp;guid=8c16a42076b9405faca0734df149a02f&amp;type=3#globalStyle"/>
+    <Style src="project://database/Assets/UI%20Toolkit/PauseMenu/PauseMenuUI.uss?fileID=7433441132597879392&amp;guid=a211a1b79c67ce048b4a07061df13e9f&amp;type=3#PauseMenuUI"/>
+    <ui:VisualElement name="Root"
+                      style="flex-grow: 1; background-color: rgba(0, 0, 0, 0.7); align-items: center; justify-content: center;">
+        <ui:VisualElement name="PauseMenu" class="popup-container-sm">
+            <ui:Label text="PAUSED" class="popup-title"/>
+            <ui:Button text="Resume" name="ResumeButton" class="menu-button"/>
+            <ui:Button text="Settings" name="SettingsButton" class="menu-button"/>
+            <ui:Button text="Main Menu" name="MainMenuButton" class="menu-button"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

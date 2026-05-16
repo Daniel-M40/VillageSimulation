@@ -1,0 +1,106 @@
+<ui:UXML
+        xmlns:ui="UnityEngine.UIElements"
+        noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd"
+        editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Common/globalStyle.uss"/>
+    <Style src="project://database/Assets/UI%20Toolkit/NewGame/NewGameUI.uss"/>
+
+    <ui:VisualElement name="root" class="root-container">
+        <!-- Header -->
+        <ui:VisualElement name="Header" class="header-section">
+            <ui:Label text="New Simulation" class="page-title"/>
+        </ui:VisualElement>
+
+        <!-- Main Content -->
+        <ui:VisualElement name="Content" class="content-section">
+            <!-- Left Panel - World Settings -->
+            <ui:VisualElement name="WorldSettingsPanel" class="settings-panel">
+                <ui:Label text="World Configuration" class="panel-title"/>
+
+                <!-- World Name -->
+                <ui:VisualElement class="setting-group">
+                    <ui:Label text="World Name" class="setting-label"/>
+
+                    <ui:TextField
+                            name="WorldNameField"
+                            class="world-name-input"
+                            value="New World"
+                            max-length="20"
+                            focusable="true"
+                    />
+
+                </ui:VisualElement>
+
+                <!-- World Size -->
+                <ui:VisualElement class="setting-group">
+                    <ui:Label text="World Size" class="setting-label"/>
+                    <ui:VisualElement class="button-group">
+                        <ui:Button name="WorldSizeSmall" text="Small" class="menu-button toggle-button"/>
+                        <ui:Button name="WorldSizeMedium" text="Medium" class="menu-button toggle-button active"/>
+                        <ui:Button name="WorldSizeLarge" text="Large" class="menu-button toggle-button"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- Biome Type -->
+                <ui:VisualElement class="setting-group">
+                    <ui:Label text="Primary Biome" class="setting-label"/>
+                    <ui:VisualElement class="button-group">
+                        <ui:Button name="BiomeTemperate" text="Temperate" class="menu-button toggle-button active"/>
+                        <ui:Button name="BiomeDesert" text="Desert" class="menu-button toggle-button"/>
+                        <ui:Button name="BiomeSnow" text="Snow" class="menu-button toggle-button"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- Resource Abundance -->
+                <ui:VisualElement class="setting-group">
+                    <ui:Label text="Resource Abundance" class="setting-label"/>
+                    <ui:VisualElement class="button-group">
+                        <ui:Button name="ResourceScarce" text="Scarce" class="menu-button toggle-button"/>
+                        <ui:Button name="ResourceNormal" text="Normal" class="menu-button toggle-button active"/>
+                        <ui:Button name="ResourceAbundant" text="Abundant" class="menu-button toggle-button"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <!-- Right Panel - AI & Simulation Settings -->
+            <ui:VisualElement name="AISettingsPanel" class="settings-panel">
+                <ui:Label text="Population and AI" class="panel-title"/>
+
+                <!-- Starting Population (Per Village) -->
+                <ui:VisualElement class="setting-group">
+                    <ui:Label text="Starting Villagers" class="setting-label"/>
+                    <ui:VisualElement class="button-group">
+                        <ui:Button name="PopulationSmall" text="1-3" class="menu-button toggle-button"/>
+                        <ui:Button name="PopulationMedium" text="3-5" class="menu-button toggle-button active"/>
+                        <ui:Button name="PopulationLarge" text="5-10" class="menu-button toggle-button"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- Village Density -->
+                <ui:VisualElement class="setting-group">
+                    <ui:Label text="Village Density" class="setting-label"/>
+                    <ui:VisualElement class="button-group">
+                        <ui:Button name="VillageLow" text="Low" class="menu-button toggle-button"/>
+                        <ui:Button name="VillageMedium" text="Medium" class="menu-button toggle-button active"/>
+                        <ui:Button name="VillageHigh" text="High" class="menu-button toggle-button"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- Random Seed -->
+                <ui:VisualElement class="setting-group">
+                    <ui:Label text="Seed" class="setting-label"/>
+                    <ui:VisualElement class="horizontal-group">
+                        <ui:IntegerField name="SeedField" class="seed-input" max-length="7"/>
+                        <ui:Button name="RandomiseSeedBtn" text="🎲" class="menu-button icon-button"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Action Buttons -->
+        <ui:VisualElement name="ActionButtons" class="action-section">
+            <ui:Button name="BackBtn" text="Back" class="menu-button secondary-button"/>
+            <ui:Button name="StartSimulationBtn" text="Start Simulation" class="menu-button btn-primary"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

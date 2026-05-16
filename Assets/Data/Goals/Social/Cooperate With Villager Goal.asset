@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2c32669a05d44a89f2a87655e0f626d, type: 3}
+  m_Name: Cooperate With Villager Goal
+  m_EditorClassIdentifier: Assembly-CSharp::GOAP.Data.AgentGoalData
+  goalName: Cooperate With Villager
+  goalCategory: 4
+  consideration: {fileID: 11400000, guid: 890ea32d980ea5f44bbd1517721e570c, type: 2}
+  desiredEffectBeliefKey: {fileID: 11400000, guid: 7d8ce5451d1e29d4ba963c5dcef7c3ed, type: 2}
+  cooldownSeconds: 5
+  debugEvaluationLog: 0
+  description: 

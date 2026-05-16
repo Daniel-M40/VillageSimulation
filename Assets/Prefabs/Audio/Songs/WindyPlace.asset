@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1727db5f4f489848a541c9857af5ff1, type: 3}
+  m_Name: WindyPlace
+  m_EditorClassIdentifier: Assembly-CSharp::SimpleAudioManager.Song
+  reverbTail: 0
+  intensityClips:
+  - {fileID: 8300000, guid: 37625dc497e03ec4c8b3cc8f76734101, type: 3}
+  - {fileID: 8300000, guid: 077d0a4708e70e64bb00060493c20a0b, type: 3}

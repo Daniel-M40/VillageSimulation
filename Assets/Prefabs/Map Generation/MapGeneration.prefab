@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2278582869889435388
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3211677089499317410}
+  - component: {fileID: 1342066582653101563}
+  m_Layer: 0
+  m_Name: MapGeneration
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3211677089499317410
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2278582869889435388}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.76086, y: -3.78235, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1342066582653101563
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2278582869889435388}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8e360fe6cbdcb343a88582f08e721dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MapGeneration
+  loadingScreenUI: {fileID: 0}
+  presets: {fileID: 11400000, guid: a5d7a16938e23d346b7309f646d275f0, type: 2}
+  biomeThresholds: {fileID: 11400000, guid: ecfeea153059e9840b78c0116c51c6df, type: 2}
+  generationSettings: {fileID: 11400000, guid: 9e4894422b8aae64490b06548300630e, type: 2}
+  resourceSmartObject: {fileID: 208795962502151066, guid: 5e13b08aaca464443b7df3b2c84ff054, type: 3}
+  resourceContainerName: Resources
+  villageSmartObject: {fileID: 2014463753504876694, guid: 08227aacab3225a47be35f8913194260, type: 3}
+  villagerContainerName: Villages
+  plainsAnimalPrefabs:
+  - {fileID: 5555744101320652696, guid: 4b231e7aad6f5ca4abc7f7686c0506ad, type: 3}
+  waterAnimalPrefabs:
+  - {fileID: 5555744101320652696, guid: 3f020f52ddc226845a5f55c361b7bad5, type: 3}
+  worldTilemap: {fileID: 0}
+  forestTile: {fileID: 11400000, guid: 13f79191f4be3c048a2467f2f5e78c34, type: 2}
+  plainsTile: {fileID: 11400000, guid: 13f79191f4be3c048a2467f2f5e78c34, type: 2}
+  desertTile: {fileID: 11400000, guid: a1ea0faf33ffe7e46862b069e04b358b, type: 2}
+  snowTile: {fileID: 11400000, guid: 510ae34da5f14b04ca33a424fe6f6276, type: 2}
+  waterTile: {fileID: 11400000, guid: 6bbf47e3d351b094290e8bc92ea7db10, type: 2}
+  measuringPerformance: 0
+  experimentConfig: {fileID: 11400000, guid: c02c5644096deb54e82d9c908e7dd588, type: 2}
+  mainMenuScene:
+    m_SceneAsset: {fileID: 102900000, guid: 7506ca1f5e29a914387f6fce252d5dcc, type: 3}
+    m_SceneName: MainMenuScene

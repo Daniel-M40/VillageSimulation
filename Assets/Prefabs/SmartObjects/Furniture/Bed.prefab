@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &16297190852449676
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1423737857936563522, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.7657187
+      objectReference: {fileID: 0}
+    - target: {fileID: 1423737857936563522, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3.3110337
+      objectReference: {fileID: 0}
+    - target: {fileID: 1423737857936563522, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1423737857936563522, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1423737857936563522, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1423737857936563522, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1423737857936563522, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1423737857936563522, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1423737857936563522, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1423737857936563522, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2467468667198733031, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      propertyPath: objectName
+      value: Bed
+      objectReference: {fileID: 0}
+    - target: {fileID: 2467468667198733031, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      propertyPath: objectType
+      value: 
+      objectReference: {fileID: 11400000, guid: 8b39936b10c95784a8bb0bfac9a843c2, type: 2}
+    - target: {fileID: 3555875015982066793, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      propertyPath: m_Name
+      value: Bed
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675836837627523746, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675836837627523746, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      propertyPath: m_Color.b
+      value: 0.8792453
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675836837627523746, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      propertyPath: m_Color.g
+      value: 0.8792453
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675836837627523746, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      propertyPath: m_Color.r
+      value: 0.8792453
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675836837627523746, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 1299515054491209983, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3555875015982066793, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3813186450622593660}
+  m_SourcePrefab: {fileID: 100100000, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+--- !u!1 &3558098009945602533 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3555875015982066793, guid: 88b391734c948e0458229bafb28285e3, type: 3}
+  m_PrefabInstance: {fileID: 16297190852449676}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &3813186450622593660
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3558098009945602533}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0890c2a9e86c41af817e0ab4b507b58d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SmartObjects.BaseSmartObject
+  objectName: Bed
+  objectType: {fileID: 11400000, guid: 8b39936b10c95784a8bb0bfac9a843c2, type: 2}

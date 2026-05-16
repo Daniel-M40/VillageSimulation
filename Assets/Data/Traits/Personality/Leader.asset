@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f96ba663d03440ea0e255b2d61304bb, type: 3}
+  m_Name: Leader
+  m_EditorClassIdentifier: Assembly-CSharp::Components.Stats.TraitData
+  traitKey: {fileID: 11400000, guid: 6cb75cf8963174f4cbd6041cf9038f6e, type: 2}
+  considerationBiases:
+  - considerationKey: {fileID: 11400000, guid: 2a767f7998c836141a63a17a305cdbf9, type: 2}
+    bias: 0.2
+  actionBiases: []
+  observationBiases:
+  - context: 4
+    opinionMultiplier: 2
+    opinionBonus: 10
+  achieveTraitThreshold: 0
+  actionEffectKey: {fileID: 11400000, guid: 2a767f7998c836141a63a17a305cdbf9, type: 2}

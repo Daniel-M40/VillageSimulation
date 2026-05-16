@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cbe3bf2a6ae486692845c875368e73e, type: 3}
+  m_Name: EatVillager
+  m_EditorClassIdentifier: Assembly-CSharp::GOAP.Data.AgentActionData
+  actionName: Eat Villager
+  priority: 1
+  producesThoughts: 1
+  requiredObjectType: {fileID: 11400000, guid: f4d80c305520be94382efb43fd990615, type: 2}
+  requiresReservation: 1
+  strategyType: 2
+  relationshipEffectTrigger:
+    opinionDelta: 0
+    familiarityDelta: 0
+  completionEffects:
+  - thresholdValue: 0
+    effect: {fileID: 11400000, guid: 934aa16a83be79b4b808dbcfee466ecc, type: 2}
+    type: 2
+    duration: 600
+  locationStrategy: {fileID: 0}
+  spawnObject: {fileID: 0}
+  duration: 9
+  wanderRadius: 0
+  blackboardDataSO: {fileID: 11400000, guid: 09076561abed4c34d95c6061f7ff84e8, type: 2}
+  incrementTimer: 1
+  increase: 100
+  decrease: 0
+  preconditionKeys:
+  - {fileID: 11400000, guid: dd3c3eee92883e044a1a7c128abfcf43, type: 2}
+  effectKeys:
+  - {fileID: 11400000, guid: 415fb3ef13079f147a884a28d424c27b, type: 2}
+  description: 

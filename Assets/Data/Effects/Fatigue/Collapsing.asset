@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfecff0dc99447f6b638edf63f1745de, type: 3}
+  m_Name: Collapsing
+  m_EditorClassIdentifier: Assembly-CSharp::Components.Blackboard.Stats.Effects.StatusEffectDataSO
+  statModifications:
+  - targetStat: {fileID: 11400000, guid: 2a7073f4eea8555458fdac75be7003c9, type: 2}
+    changePerSecond: -0.2
+  - targetStat: {fileID: 11400000, guid: de41208d92f89084a93c98a6865fb172, type: 2}
+    changePerSecond: -1
+  key: {fileID: 11400000, guid: b2c3d4e5f6071809100a0b0c0d0e0f11, type: 2}

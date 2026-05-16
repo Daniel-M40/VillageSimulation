@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d86f060a9cfa8be408810971b25d5489, type: 3}
+  m_Name: Bountiful Harvest World Event Effect
+  m_EditorClassIdentifier: Assembly-CSharp::Event.Effects.WorldEventEffect
+  templateId: bountiful_harvest
+  durationSeconds: 0
+  instantResourceChanges:
+  - blackboardKey: FoodResource
+    delta: 10
+  periodicDrains: []
+  huntingRewardMultiplier: 1

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cbe3bf2a6ae486692845c875368e73e, type: 3}
+  m_Name: MoveToAnimal
+  m_EditorClassIdentifier: Assembly-CSharp::GOAP.Data.AgentActionData
+  actionName: MoveToAnimal
+  priority: 1
+  producesThoughts: 1
+  requiredObjectType: {fileID: 11400000, guid: a257dcd57aea50b41998a119cccbe3f1, type: 2}
+  requiresReservation: 1
+  strategyType: 0
+  relationshipEffectTrigger:
+    opinionDelta: 0
+    familiarityDelta: 0
+  completionEffects: []
+  locationStrategy: {fileID: 11400000, guid: 6acdc64bb56610f45b109c5b594cdffd, type: 2}
+  spawnObject: {fileID: 0}
+  duration: 0
+  wanderRadius: 0
+  blackboardDataSO: {fileID: 0}
+  incrementTimer: 1
+  increase: 0
+  decrease: 0
+  preconditionKeys: []
+  effectKeys:
+  - {fileID: 11400000, guid: ce5ffc2ff05c35a439b828d52707ef8b, type: 2}
+  description: 

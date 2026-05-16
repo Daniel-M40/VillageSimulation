@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfecff0dc99447f6b638edf63f1745de, type: 3}
+  m_Name: Uplifted
+  m_EditorClassIdentifier: Assembly-CSharp::Components.Blackboard.Stats.Effects.StatusEffectDataSO
+  statModifications:
+  - targetStat: {fileID: 11400000, guid: de41208d92f89084a93c98a6865fb172, type: 2}
+    changePerSecond: 1.0
+  - targetStat: {fileID: 11400000, guid: 667dcbaf9bd912d40aaee15003a5e135, type: 2}
+    changePerSecond: 0.5
+  key: {fileID: 0}

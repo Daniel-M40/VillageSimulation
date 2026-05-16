@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cbe3bf2a6ae486692845c875368e73e, type: 3}
+  m_Name: MoveToFoodStorage
+  m_EditorClassIdentifier: Assembly-CSharp::GOAP.Data.AgentActionData
+  actionName: MoveToFoodStorage
+  cost: 1
+  requiredObjectType: {fileID: 11400000, guid: 79abd8a1893220c42b758ea59cdd0d14, type: 2}
+  requiresReservation: 0
+  strategyType: 0
+  locationStrategy: {fileID: 11400000, guid: 6acdc64bb56610f45b109c5b594cdffd, type: 2}
+  spawnObject: {fileID: 0}
+  duration: 0
+  wanderRadius: 0
+  blackboardDataSO: {fileID: 0}
+  incrementTimer: 1
+  increase: 0
+  decrease: 0
+  preconditionKeys: []
+  effectKeys:
+  - {fileID: 11400000, guid: 79abd8a1893220c42b758ea59cdd0d14, type: 2}
+  description: 

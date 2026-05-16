@@ -1,0 +1,102 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/MainGame/MainGameUI.uss?fileID=7433441132597879392&amp;guid=2d23cc6ad030ab246a01157f4f6d3346&amp;type=3#MainGameUI" />
+    <Style src="project://database/Assets/UI%20Toolkit/Common/globalStyle.uss?fileID=7433441132597879392&amp;guid=8c16a42076b9405faca0734df149a02f&amp;type=3#globalStyle" />
+    <ui:VisualElement ame="GameUI" class="game-ui-root">
+        <ui:VisualElement name="TopBar" class="top-bar">
+            <ui:VisualElement name="ResourcesPanel" class="panel resources-panel">
+                <!-- POPULATION -->
+                <ui:VisualElement class="resource-group">
+                    <ui:Label text="👥" class="resource-icon" />
+                    <ui:Label text="5/10" name="Population" class="resource-value" />
+                </ui:VisualElement>
+                
+                <!-- WOOD -->
+                <ui:VisualElement class="resource-group">
+                    <ui:Label text="🪵" class="resource-icon" />
+                    <ui:Label text="0" name="WoodResource" class="resource-value" />
+                </ui:VisualElement>
+                
+                <!-- FOOD -->
+                <ui:VisualElement class="resource-group">
+                    <ui:Label text="🥩" class="resource-icon" />
+                    <ui:Label text="0" name="FoodResource" class="resource-value" />
+                </ui:VisualElement>
+                
+            </ui:VisualElement>
+            <ui:VisualElement />
+            <ui:VisualElement class="empty-panel">
+                <ui:VisualElement name="TimePanel" class="panel time-panel">
+                    <ui:Label text="08:30" name="Time" class="time-clock" />
+                    <ui:VisualElement class="time-buttons">
+                        <ui:Button text="||" name="Pause" tooltip="Pause" class="btn-time" />
+                        <ui:Button text="▶" name="Play" tooltip="Normal Speed" class="btn-time btn-active" />
+                        <ui:Button text="▶▶" name="Fast" tooltip="Fast Forward" class="btn-time" />
+                        <ui:Button text="▶▶▶" name="Faster" tooltip="Very Fast" class="btn-time" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="MenuPanel" class="panel menu-panel">
+                    <ui:Button text="☰" name="PauseMenuButton" tooltip="Pause Menu" class="btn-menu" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="Body" class="body">
+            <ui:VisualElement name="EventsPanel" class="events-panel">
+                <ui:Label text="Events" class="panel-title" />
+                <ui:ScrollView name="EventsList" class="events-scroll" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="Footer" class="footer">
+            <ui:VisualElement name="SelectionPanel" class="selection-panel">
+                <ui:VisualElement name="SelectionHeader" class="selection-header">
+                    <ui:Label text="No Selection" name="SelectionName" class="selection-name" />
+                    <ui:Label text="Villager" name="SelectionType" class="selection-type" />
+                </ui:VisualElement>
+                <ui:VisualElement name="SelectionBody" class="selection-body">
+                    <ui:TabView name="EntityTabs" class="entity-tabs" style="flex-direction: column;">
+                        <ui:Tab title="Stats" label="Stats">
+                            <ui:Button name="SwapViewMode" class="menu-button-sm" text="Chart View"/>
+                            <ui:VisualElement name="StatsContainer" class="tab-content stats-column" />
+                        </ui:Tab>
+                        <ui:Tab text="Traits" label="Traits">
+                            <ui:ScrollView name="TraitsContainer" class="tab-content effects-column" />
+                        </ui:Tab>
+                        <ui:Tab title="Activity" label="Action">
+                            <ui:VisualElement class="tab-content activity-column">
+                                <ui:VisualElement class="activity-info">
+                                    <ui:Label text="Goal:" class="activity-label" />
+                                    <ui:Label text="Keep Hunger Up" name="CurrentGoal" class="activity-value goal-value" />
+                                </ui:VisualElement>
+                                <ui:VisualElement class="activity-info">
+                                    <ui:Label text="Action:" class="activity-label" />
+                                    <ui:Label text="GetFood (Running)" name="CurrentAction" class="activity-value action-value" />
+                                </ui:VisualElement>
+                                <ui:VisualElement class="activity-info">
+                                    <ui:Label text="Priority:" class="activity-label" />
+                                    <ui:Label text="0.92" name="GoalPriority" class="activity-value" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:Tab>
+                        <ui:Tab title="Plan" label="Plan">
+                            <ui:VisualElement class="tab-content plan-column">
+                                <ui:ScrollView name="ActionPlanList" class="plan-scroll" />
+                                <ui:Label text="Total Cost: 2.0" name="TotalCost" class="plan-total" />
+                            </ui:VisualElement>
+                        </ui:Tab>
+                        <ui:Tab text="StatusEffects" label="Status Effects">
+                            <ui:ScrollView name="EffectsContainer" class="tab-content effects-column" />
+                        </ui:Tab>
+                        <ui:Tab title="UtilityEval" label="Utility Eval">
+                            <ui:VisualElement name="UtilityEvalContainer" class="tab-content stats-column" />
+                        </ui:Tab>
+                        <ui:Tab title="Thoughts" label="Thoughts">
+                            <ui:ScrollView name="ThoughtsContainer" class="tab-content stats-column" />
+                        </ui:Tab>
+                        <ui:Tab title="Relationship" label="Relationship">
+                            <ui:VisualElement name="RelationshipStatsContainer" class="tab-content stats-column" />
+                        </ui:Tab>
+                    </ui:TabView>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

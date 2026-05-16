@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd"
+         editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/EntitiesTagCss.uss?fileID=7433441132597879392&amp;guid=ec71af92bfcf2454cab4bcf9d6659f03&amp;type=3#EntitiesTagCss"/>
+    <ui:VisualElement style="flex-grow: 1;">
+        <ui:Label name="EntityLabel" text="Name: " class="txt-colour"/>
+    </ui:VisualElement>
+</ui:UXML>

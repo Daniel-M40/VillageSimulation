@@ -1,0 +1,62 @@
+GridBackground {
+    --grid-background-color: rgb(40, 40, 40);
+    --line-color: rgba(255, 255, 255, 0.1);
+    --thick-line-color: rgba(255, 255, 255, 0.15);
+    --spacing: 20;
+}
+
+.belief-node {
+    background-color: rgb(60, 80, 100);
+    border-color: rgb(80, 120, 160);
+    border-width: 2px;
+    border-radius: 8px;
+    min-width: 150px;
+}
+
+.belief-node #title {
+    background-color: rgb(50, 70, 90);
+    color: rgb(200, 220, 255);
+    font-size: 14px;
+    -unity-font-style: bold;
+}
+
+.action-node {
+    background-color: rgb(80, 60, 100);
+    border-color: rgb(120, 80, 160);
+    border-width: 2px;
+    border-radius: 8px;
+    min-width: 180px;
+}
+
+.action-node #title {
+    background-color: rgb(70, 50, 90);
+    color: rgb(220, 200, 255);
+    font-size: 14px;
+    -unity-font-style: bold;
+}
+
+.goal-node {
+    background-color: rgb(100, 80, 60);
+    border-color: rgb(160, 120, 80);
+    border-width: 2px;
+    border-radius: 8px;
+    min-width: 160px;
+}
+
+.goal-node #title {
+    background-color: rgb(90, 70, 50);
+    color: rgb(255, 220, 180);
+    font-size: 14px;
+    -unity-font-style: bold;
+}
+
+/* Highlight current action/goal in play mode */
+.current-action {
+    border-color: rgb(255, 200, 0);
+    border-width: 4px;
+}
+
+.current-goal {
+    border-color: rgb(255, 150, 0);
+    border-width: 4px;
+}

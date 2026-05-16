@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21a3aa49576d498da3b1fd359b3cadd5, type: 3}
+  m_Name: Desperate Stat Condition Trigger
+  m_EditorClassIdentifier: Assembly-CSharp::Components.Blackboard.Stats.StatCondition.StatConditionTrigger
+  triggerName: Desperate Trigger
+  conditions:
+  - statDataSo: {fileID: 11400000, guid: de41208d92f89084a93c98a6865fb172, type: 2}
+    comparison: 0
+    value: 15
+  - statDataSo: {fileID: 11400000, guid: 09076561abed4c34d95c6061f7ff84e8, type: 2}
+    comparison: 0
+    value: 10
+  traitToGrant: {fileID: 11400000, guid: 4ea3089a38e499e47a74987441d1f4ee, type: 2}
+  requiredTrait: {fileID: 0}
+  moodImpact: 0
+  cooldownSeconds: 60

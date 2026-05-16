@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f96ba663d03440ea0e255b2d61304bb, type: 3}
+  m_Name: Jealous
+  m_EditorClassIdentifier: Assembly-CSharp::Components.Traits.TraitData
+  traitKey: {fileID: 11400000, guid: 905424c009ec71441873da73dc147178, type: 2}
+  considerationBiases:
+  - considerationKey: {fileID: 11400000, guid: 0256aa2e179104f4eb4f8d02a402d094, type: 2}
+    bias: -0.2
+  actionBiases: []
+  observationBiases:
+  - context: 3
+    opinionMultiplier: 0
+    opinionBonus: -2
+  - context: 4
+    opinionMultiplier: 0
+    opinionBonus: -2.2
+  - context: 5
+    opinionMultiplier: 0
+    opinionBonus: -2.8
+  achieveTraitThreshold: 0
+  actionEffectKey: {fileID: 0}

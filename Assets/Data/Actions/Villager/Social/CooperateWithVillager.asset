@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cbe3bf2a6ae486692845c875368e73e, type: 3}
+  m_Name: CooperateWithVillager
+  m_EditorClassIdentifier: Assembly-CSharp::GOAP.Data.AgentActionData
+  actionName: Cooperate With
+  priority: 1
+  producesThoughts: 1
+  requiredObjectType: {fileID: 0}
+  requiresReservation: 0
+  strategyType: 6
+  relationshipEffectTrigger:
+    opinionDelta: 10
+    familiarityDelta: 5
+  completionEffects:
+  - thresholdValue: 0
+    effect: {fileID: 11400000, guid: 934aa16a83be79b4b808dbcfee466ecc, type: 2}
+    type: 2
+    duration: 60
+  locationStrategy: {fileID: 0}
+  spawnObject: {fileID: 0}
+  duration: 5
+  wanderRadius: 0
+  blackboardDataSO: {fileID: 11400000, guid: 667dcbaf9bd912d40aaee15003a5e135, type: 2}
+  incrementTimer: 1
+  increase: 15
+  decrease: 0
+  preconditionKeys:
+  - {fileID: 11400000, guid: dd3c3eee92883e044a1a7c128abfcf43, type: 2}
+  effectKeys:
+  - {fileID: 11400000, guid: 7d8ce5451d1e29d4ba963c5dcef7c3ed, type: 2}
+  description: 

@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7cdd791649fd4b06ad2a1a2af3cdf85b, type: 3}
+  m_Name: Event Database
+  m_EditorClassIdentifier: Assembly-CSharp::Event.Data.EventDatabase
+  _eventSound: {fileID: 8300000, guid: 7a83cb2db5e75e64887ce1f9ba5ad65b, type: 3}
+  _criticalEventSound: {fileID: 8300000, guid: 7a83cb2db5e75e64887ce1f9ba5ad65b, type: 3}
+  templates:
+  - templateId: food_storage_damaged
+    type: 0
+    priority: 1
+    messageFormat: Village Food Storage Damaged
+    weight: 1
+    cooldownSeconds: 60
+    overrideSound: {fileID: 0}
+    fireOnce: 1
+  - templateId: villager_death
+    type: 2
+    priority: 1
+    messageFormat: Villager {{name}} died {{cause}}
+    weight: 1
+    cooldownSeconds: 0
+    overrideSound: {fileID: 8300000, guid: 2ebfd40694e0bd8498a173a7067b8e37, type: 3}
+    fireOnce: 0
+  - templateId: drought
+    type: 0
+    priority: 1
+    messageFormat: A drought has struck the village
+    weight: 0.8
+    cooldownSeconds: 600
+    overrideSound: {fileID: 0}
+    fireOnce: 0
+  - templateId: harsh_winter
+    type: 0
+    priority: 1
+    messageFormat: A harsh winter has set in
+    weight: 0.8
+    cooldownSeconds: 600
+    overrideSound: {fileID: 0}
+    fireOnce: 0
+  - templateId: animal_plague
+    type: 0
+    priority: 1
+    messageFormat: A plague has struck the animals
+    weight: 0.6
+    cooldownSeconds: 600
+    overrideSound: {fileID: 0}
+    fireOnce: 0
+  - templateId: bountiful_harvest
+    type: 0
+    priority: 0
+    messageFormat: A bountiful harvest has blessed the village
+    weight: 1
+    cooldownSeconds: 600
+    overrideSound: {fileID: 0}
+    fireOnce: 0

@@ -1,0 +1,22 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd"
+         editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Common/globalStyle.uss?fileID=7433441132597879392&amp;guid=8c16a42076b9405faca0734df149a02f&amp;type=3#globalStyle"/>
+    <Style src="project://database/Assets/UI%20Toolkit/LoadGameMenu/LoadGameMenuUI.uss?fileID=7433441132597879392&amp;guid=4d791d7a1fe861a44b833024882c95b2&amp;type=3#LoadGameMenuUI"/>
+    <ui:VisualElement name="root" class="root-container">
+        <ui:VisualElement name="Header" class="header-section">
+            <ui:Label text="Load Game" class="page-title"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="WorldListContainer" class="world-list-container">
+            <ui:ScrollView name="WorldScrollView" class="world-scroll-view"/>
+            <ui:VisualElement name="EmptyState" class="empty-state">
+                <ui:Label text="No saved worlds found" class="empty-state-title"/>
+                <ui:Label text="Create a new world to get started" class="empty-state-subtitle"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="ActionButtons" class="action-section">
+            <ui:Button name="BackBtn" text="Back" class="menu-button btn-secondary"/>
+            <ui:Button name="DeleteWorldBtn" text="Delete Selected" class="menu-button btn-danger"/>
+            <ui:Button name="LoadWorldBtn" text="Load World" class="menu-button btn-primary"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

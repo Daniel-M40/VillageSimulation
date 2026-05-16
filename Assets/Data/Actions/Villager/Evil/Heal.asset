@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cbe3bf2a6ae486692845c875368e73e, type: 3}
+  m_Name: Heal
+  m_EditorClassIdentifier: Assembly-CSharp::GOAP.Data.AgentActionData
+  actionName: Heal
+  priority: 1
+  producesThoughts: 1
+  requiredObjectType: {fileID: 11400000, guid: 0b555548e4d24a54294ac57df758b434, type: 2}
+  requiresReservation: 1
+  strategyType: 2
+  completionEffects: []
+  locationStrategy: {fileID: 0}
+  spawnObject: {fileID: 0}
+  duration: 10
+  wanderRadius: 0
+  blackboardDataSO: {fileID: 11400000, guid: 2a7073f4eea8555458fdac75be7003c9, type: 2}
+  incrementTimer: 1
+  increase: 1
+  decrease: 0
+  preconditionKeys:
+  - {fileID: 11400000, guid: 0b555548e4d24a54294ac57df758b434, type: 2}
+  effectKeys:
+  - {fileID: 11400000, guid: 0b2784f28b184264b8214e45728cc078, type: 2}
+  description: 

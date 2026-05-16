@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24cac51617be4a56a1931c3368b9e0c8, type: 3}
+  m_Name: Villager Trait Configuration
+  m_EditorClassIdentifier: Assembly-CSharp::Components.Traits.TraitConfiguration
+  traitDataList:
+  - {fileID: 11400000, guid: d0f1654215f1e324ba424545b2d5bfbe, type: 2}
+  - {fileID: 11400000, guid: 5173d8ce08895a14088372ff608efaca, type: 2}
+  - {fileID: 11400000, guid: a9100ac444d90374cb91efd2293e5ce7, type: 2}
+  - {fileID: 11400000, guid: 3ddbeef71315876418624050cbec89c6, type: 2}
+  - {fileID: 11400000, guid: 15bffcad90f905249a1e02183854605b, type: 2}
+  - {fileID: 11400000, guid: 15bffcad90f905249a1e02183854605b, type: 2}
+  - {fileID: 11400000, guid: 4ea3089a38e499e47a74987441d1f4ee, type: 2}
+  - {fileID: 11400000, guid: 5ad41d652f12023409a8e5ded3b2291c, type: 2}
+  - {fileID: 11400000, guid: c7cf40bf9910ca346a3d45476bac2eb5, type: 2}
+  - {fileID: 11400000, guid: 3143238c4fcdc4440b497175292519d8, type: 2}
+  - {fileID: 11400000, guid: 5b2af1a1d33447248acb80d9e3e30e11, type: 2}
+  - {fileID: 11400000, guid: c8cff8379d11e594b8756dd1cd3594d7, type: 2}
+  chanceToAddTrait: 1
+  maxTraits: 3
